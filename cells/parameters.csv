@@ -1,0 +1,25 @@
+cell_id,parameter,value,unit,status
+1,Positive electrode diffusivity,5.944848776965584e-15,m^2/s,fitted
+1,Negative electrode diffusivity,4.277216619348511e-14,m^2/s,fitted
+1,Positive particle radius,3.98e-06,m,fixed
+1,Negative particle radius,4.18e-06,m,fixed
+1,Negative electrode active material volume fraction,0.6197805586981084,fraction,fitted
+1,Positive electrode active material volume fraction,0.5453561579810552,fraction,fitted
+1,Total heat transfer coefficient,7.107123731704847,W/(m^2 K),fitted
+1,Heat capacity multiplier,1.2576934800643227,dimensionless,fitted
+2,Positive electrode diffusivity,6.0000000000000005e-15,m^2/s,fitted
+2,Negative electrode diffusivity,4.3368377250280137e-14,m^2/s,fitted
+2,Positive particle radius,3.98e-06,m,fixed
+2,Negative particle radius,4.18e-06,m,fixed
+2,Negative electrode active material volume fraction,0.5840497269676596,fraction,fitted
+2,Positive electrode active material volume fraction,0.544786267188264,fraction,fitted
+2,Total heat transfer coefficient,8.425465929959808,W/(m^2 K),fitted
+2,Heat capacity multiplier,1.4576650467942196,dimensionless,fitted
+3,Positive electrode diffusivity,6.0000000000000005e-15,m^2/s,fitted
+3,Negative electrode diffusivity,4.291521548650796e-14,m^2/s,fitted
+3,Positive particle radius,3.98e-06,m,fixed
+3,Negative particle radius,4.18e-06,m,fixed
+3,Negative electrode active material volume fraction,0.5575522453100933,fraction,fitted
+3,Positive electrode active material volume fraction,0.5279808559475787,fraction,fitted
+3,Total heat transfer coefficient,5.0,W/(m^2 K),fitted
+3,Heat capacity multiplier,1.7029273918024315,dimensionless,fitted
